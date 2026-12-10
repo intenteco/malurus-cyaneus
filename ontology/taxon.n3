@@ -1,0 +1,20 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/malurus-cyaneus> a eco:AvianSpecimen ;
+    dct:title "Superb fairy-wren (Malurus cyaneus)" ;
+    dwc:scientificName "Malurus cyaneus" ;
+    dwc:vernacularName "Superb fairy-wren" ;
+    dwc:order "Passeriformes" ;
+    dwc:family "Maluridae" ;
+    eco:bodyPlan "passerine_cocked_tail" ;
+    eco:bodyLengthM "0.14"^^xsd:decimal ;
+    eco:spanM "0.16"^^xsd:decimal ;
+    eco:adultMassKg "0.009"^^xsd:decimal ;
+    eco:groundContact "toe_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/malurus-cyaneus#socket_toe_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/malurus-cyaneus#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/malurus-cyaneus#socket_gaze> .
