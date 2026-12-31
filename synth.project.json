@@ -3,7 +3,7 @@
   "name": "malurus-cyaneus",
   "domain": "biosphere",
   "work_packet": "TW-20",
-  "entity_iri": "https://ecopunk.org/entity/taxa/malurus-cyaneus",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/malurus-cyaneus",
   "entry_source": "source/malurus-cyaneus.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

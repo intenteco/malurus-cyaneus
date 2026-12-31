@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/malurus-cyaneus",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/malurus-cyaneus",
   "slug": "malurus-cyaneus",
   "title": "Superb fairy-wren (Malurus cyaneus)",
   "source_repo": "eco-intent",
