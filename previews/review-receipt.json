@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1349952,
-    "path": "\\\\?\\C:\\github\\eco-intent\\malurus-cyaneus\\dist\\malurus-cyaneus-pbr.10d",
+    "path": "malurus-cyaneus/dist/malurus-cyaneus-pbr.10d",
     "sha256": "0748b25805fc4614b973d96d93af04618b7a87999f2d5d65d891a2ecc9183d7f"
   },
   "textures": {
     "asset_key": "outputs/malurus-cyaneus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\malurus-cyaneus\\dist\\malurus-cyaneus.hmc",
+    "hmc_path": "malurus-cyaneus/dist/malurus-cyaneus.hmc",
     "hmc_sha256": "34341d26fec0ffcd0713772aa2c67ee0dc9340f8e8d44fc05e0427c5ae38f002",
     "requested": 2,
     "resident": 2
